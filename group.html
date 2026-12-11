@@ -152,6 +152,39 @@ sections:
 
   <div class="grid grid-2">
 
+    {%- comment -%} The ERC GLOW postdoc call: shown while open, as below. {%- endcomment -%}
+    {%- assign today = site.time | date: '%Y%m%d' | plus: 0 -%}
+    {%- assign call = site.data.positions | where: 'id', 'glow-postdocs-2027' | first -%}
+    {%- assign until = call.deadline | date: '%Y%m%d' | plus: 0 -%}
+    {%- if call and until >= today %}
+    <article class="card card-wide card-open" id="glow-postdocs-2027">
+      <h3 class="card-title">Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW)</h3>
+      <p class="card-meta">Application deadline 15 January 2027</p>
+      <p>
+        I am hiring 1-2 postdoctoral researchers for the
+        <a href="https://glow-astro.org/" rel="noopener">ERC Consolidator Grant GLOW</a>
+        (Gravitational Lensing of Waves) at the
+        <a href="{{ site.affiliation.ift_url }}" rel="noopener">Instituto de Física Teórica (IFT UAM/CSIC)</a>
+        in Madrid. GLOW exploits the wave nature of gravitational waves and
+        other coherent astrophysical signals. Two directions are of particular
+        interest: gravitational-wave data analysis (searches, parameter
+        estimation, machine learning, population inference) and wave-optics
+        lensing (theory, computation, dispersive propagation and applications to
+        fast radio bursts). Other directions within the scope of GLOW are also
+        considered.
+      </p>
+      <p>
+        The appointment is for two years, extendable to a third, with a flexible
+        start no later than fall 2027. Candidates should hold a PhD in physics,
+        astronomy or a related field by the starting date. Applications,
+        including three recommendation letters, go through the
+        <a href="https://calls.ift.uam-csic.es/convocatoria/Njg=" rel="noopener">IFT call page</a>,
+        which lists the required documents. Questions are welcome at
+        <a href="mailto:miguel.zumalacarregui@csic.es">miguel.zumalacarregui@csic.es</a>.
+      </p>
+    </article>
+    {%- endif %}
+
     {%- comment -%}
       Shown only while its entry in _data/positions.yml is open, the same rule
       as the home page's "Open call" line, so the two come and go together.

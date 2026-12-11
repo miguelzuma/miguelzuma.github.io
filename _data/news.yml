@@ -14,6 +14,16 @@
 # record. Past a dozen or so, this wants an archive page rather than a longer
 # home page.
 
+- date: 2026-12-11
+  text: >-
+    1-2 postdoctoral positions in gravitational waves and wave-optics lensing
+    are open with the ERC GLOW project at IFT Madrid. Deadline 15 January 2027.
+  links:
+    - text: "call and application"
+      url: "https://calls.ift.uam-csic.es/convocatoria/Njg="
+    - text: "details"
+      url: "/group.html#glow-postdocs-2027"
+
 - date: 2026-11-12
   text: >-
     Euclid released DR1 Foundation, its first major data release, including a
