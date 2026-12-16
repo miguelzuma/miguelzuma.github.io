@@ -86,20 +86,6 @@ current:
     years: "2026–"
     topic: "Searches for lensed gravitational waves, and the data analysis behind them."
 
-  - name: "Pablo Vega del Castillo"
-    sortkey: "vega del castillo"
-    stage: masters
-    role: "Master's student, LMU"
-    years: "2026"
-    topic: "Quasi-periodic lensed starlight from supermassive black-hole binaries."
-
-  - name: "Matteo Pagani"
-    sortkey: "pagani"
-    stage: masters
-    role: "Master's student, U. Bologna (co-supervised)"
-    years: "2026"
-    topic: "Weak lensing of gravitational waves, and the connection to Euclid."
-
   - name: "Louis Salimbeni"
     sortkey: "salimbeni"
     stage: masters
@@ -361,6 +347,20 @@ former:
     end: 2024
     role: "Research project, LMU"
     years: "2023–2024"
+
+  - name: "Matteo Pagani"
+    sortkey: "pagani"
+    stage: masters
+    end: 2026
+    role: "Master's student, U. Milano-Bicocca (co-supervised)"
+    years: "2026"
+
+  - name: "Pablo Vega del Castillo"
+    sortkey: "vega del castillo"
+    stage: masters
+    end: 2026
+    role: "Master's student, LMU"
+    years: "2025–2026"
 
   - name: "Julius Streibert"
     sortkey: "streibert"
