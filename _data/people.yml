@@ -54,8 +54,6 @@ current:
     stage: postdoc
     role: "Postdoctoral researcher"
     years: "2026–"
-    incoming: true
-    starts: "November 2026"
     topic: "Dark-matter halos and diffraction signatures in space-based gravitational-wave data."
 
   - name: "Héctor Villarrubia-Rojo"
@@ -79,8 +77,6 @@ current:
     stage: phd
     role: "PhD student"
     years: "2026–"
-    incoming: true
-    starts: "October 2026"
     topic: "Tests of gravitational-wave propagation."
 
   - name: "Emanuela Alberici"
@@ -88,8 +84,6 @@ current:
     stage: phd
     role: "PhD student"
     years: "2026–"
-    incoming: true
-    starts: "October 2026"
     topic: "Searches for lensed gravitational waves, and the data analysis behind them."
 
   - name: "Pablo Vega del Castillo"
