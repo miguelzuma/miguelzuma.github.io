@@ -72,8 +72,6 @@ current:
     stage: postdoc
     role: "Postdoctoral researcher"
     years: "2026–"
-    incoming: true
-    starts: "November 2026"
     topic: "Lens modeling and analysis."
 
   - name: "Manon van Zyl"
