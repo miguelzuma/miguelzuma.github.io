@@ -185,6 +185,49 @@ sections:
     </article>
     {%- endif %}
 
+    {%- comment -%} The INPhINIT call: shown while open, as below. {%- endcomment -%}
+    {%- assign call = site.data.positions | where: 'id', 'inphinit-2027' | first -%}
+    {%- assign until = call.deadline | date: '%Y%m%d' | plus: 0 -%}
+    {%- if call and until >= today %}
+    <article class="card card-wide card-open" id="inphinit-2027">
+      <h3 class="card-title">PhD opportunities through “la Caixa” INPhINIT Incoming fellowships (Fall 2027)</h3>
+      <p class="card-meta">Application deadline 12 January 2027, 14:00 CET</p>
+      <p>
+        <a href="https://glow-astro.org/" rel="noopener">GLOW</a> invites
+        expressions of interest from prospective PhD students wishing to join
+        our team at the
+        <a href="{{ site.affiliation.ift_url }}" rel="noopener">Instituto de Física Teórica (IFT UAM/CSIC)</a>
+        in Madrid through the “la Caixa” Doctoral INPhINIT Incoming
+        fellowships.
+      </p>
+      <p>
+        We welcome candidates interested in gravitational-wave data analysis,
+        wave-optics lensing and fast radio bursts, with applications to dark
+        matter, astrophysics and cosmology.
+      </p>
+      <p>
+        The fellowships provide up to four years of funding and are open to
+        candidates of any nationality who meet the mobility requirement (no
+        more than 12 months living, working or studying in Spain during the
+        preceding three years).
+      </p>
+      <p>
+        Interested candidates should email
+        <a href="mailto:miguel.zumalacarregui@csic.es?subject=%5BINPhINIT27-EOI%5D%20Firstname%20Lastname">miguel.zumalacarregui@csic.es</a>
+        with subject <code>[INPhINIT27-EOI] Firstname Lastname</code>,
+        including their CV, academic transcripts and a brief description of
+        their research interests. For questions, please use the subject
+        <code>[INPhINIT27-QUESTION] Firstname Lastname</code>.
+      </p>
+      <p>
+        The application deadline is 12 January 2027, 14:00 CET, and candidates
+        must apply directly to the Foundation. Full eligibility criteria and
+        application details are on the
+        <a href="https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call" rel="noopener">“la Caixa” Foundation website</a>.
+      </p>
+    </article>
+    {%- endif %}
+
     {%- comment -%}
       Shown only while its entry in _data/positions.yml is open, the same rule
       as the home page's "Open call" line, so the two come and go together.

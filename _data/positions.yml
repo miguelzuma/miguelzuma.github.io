@@ -7,6 +7,10 @@
 #   title:     the call, as named in that block
 #   deadline:  last day to express interest (YYYY-MM-DD)
 
+- id: inphinit-2027
+  title: "“la Caixa” INPhINIT Incoming PhD fellowships"
+  deadline: 2027-01-12
+
 - id: glow-postdocs-2027
   title: "ERC GLOW postdoctoral positions"
   deadline: 2027-01-15

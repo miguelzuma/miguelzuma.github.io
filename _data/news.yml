@@ -14,6 +14,17 @@
 # record. Past a dozen or so, this wants an archive page rather than a longer
 # home page.
 
+- date: 2026-12-27
+  text: >-
+    Expressions of interest are open for PhD positions in the GLOW team at IFT
+    Madrid through the “la Caixa” INPhINIT Incoming fellowships, starting in
+    fall 2027. Deadline 12 January 2027.
+  links:
+    - text: "details"
+      url: "/group.html#inphinit-2027"
+    - text: "“la Caixa” call"
+      url: "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call"
+
 - date: 2026-12-11
   text: >-
     1-2 postdoctoral positions in gravitational waves and wave-optics lensing
